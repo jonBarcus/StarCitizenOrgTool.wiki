@@ -1,0 +1,1 @@
+`../Data/Libs/Foundry/Records/mining/mineableelements` - provides details
